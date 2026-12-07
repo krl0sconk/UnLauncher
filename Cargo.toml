@@ -45,7 +45,7 @@ egui = "0.36"
 # Only the SVG loader (Lucide icons); same version as egui.
 egui_extras = { version = "0.36", default-features = false, features = ["svg"] }
 # Same version eframe uses; only for reading the clipboard.
-egui-winit = { version = "0.36", default-features = false, features = ["clipboard"] }
+egui-winit = { version = "0.38", default-features = false, features = ["clipboard"] }
 git2 = { version = "0.21", features = ["https"] }
 # Thumbnails: decoding only, no encoders.
 image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
